@@ -74,11 +74,15 @@ I believe in building software that is scalable, maintainable, secure and delive
 
 ## 🛠️ Featured GitHub Projects
 
-I enjoy translating architecture concepts into working software through practical projects and proof of concepts.
+I enjoy translating architecture concepts into working software through practical projects and proof of concepts. Here are some of my recently updated projects:
 
-
-- **Alarm Processing PoC** – Event-driven alarm processing using C#, .NET, RabbitMQ, MassTransit and AI analysis with Ollama Phi-3.
-- **On Top Webcam** – [Short description of the project and technologies.]
+- **[AI - Alarm Processing System](https://github.com/ravitalveda/FullSaaSPoC/blob/master/README.md)** – Event-driven .NET proof of concept for alarm processing and notification fanout with RabbitMQ, MassTransit, and optional local AI analysis with Ollama.
+- **[Ollama AI - Securities Incident Processing PoC](https://github.com/ravitalveda/SecuritiesEventPlatform/blob/master/README.md)** – .NET 10 event-driven platform that processes securities-servicing incidents with RabbitMQ, MassTransit, and local AI assessment using Ollama Phi-3.
+- **[Kubernetes & Terraform PoC](https://github.com/ravitalveda/KubernetesTerraformPoC)** – Cloud-native .NET 10 platform engineering demo covering Docker, Kubernetes deployments, health probes, scaling, and Terraform-based infrastructure management.
+- **[Gero Help App](https://github.com/ravitalveda/DrVinodApp)** – Helped a doctor in Norway to reach out to his patients. It is a .NET application with a Blazor WebAssembly UI.
+- **[ISKCON Metpally Website](https://github.com/ravitalveda/iskconmetpally.github.io)** – Responsive public website for Sri Sri Radha Govardhandhari Mandir, sharing temple information, events, gallery content, and donation information. [Visit the website](https://iskconmetpally.com/).
+- **[Hare Krishna Farms Website](https://github.com/ravitalveda/Farms)** – Website for a farm community in Malaysia, featuring visitor information, stories, and a photo gallery; built with ASP.NET Web Forms and .NET Framework.
+- **On Top Webcam** – Windows app that keeps your webcam view always on top.
   
 Explore my repositories: [github.com/ravitalveda](https://github.com/ravitalveda)
 
