@@ -1,7 +1,7 @@
 
 # Rameshkumar Gudala
 
-### Senior .NET Full-Stack Engineer | Technical Lead | Cloud & AI Architecture
+### Engineering Manager | Technical Lead | Cloud & AI Architecture
 
 📍 Oslo, Norway
 
